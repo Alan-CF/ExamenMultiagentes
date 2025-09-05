@@ -1,0 +1,49 @@
+# --- Unity ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- Unity Cache/Packages ---
+# Exclude generated caches, but keep manifest/package.json
+[Ll]ibrary/
+[Pp]ackages/com.unity.package-manager/
+[Pp]ackageCache/
+[Pp]rojectSettings/UnityConnectSettings.asset
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+*.eggs/
+*.manifest
+*.spec
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+*.ipynb_checkpoints
+
